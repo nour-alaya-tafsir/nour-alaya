@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nour-alaya-tafsir.github.io/nour-alaya/sitemap.xml
